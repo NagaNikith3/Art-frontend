@@ -1,10 +1,8 @@
-import { defineConfig } from 'vite';
-import react from '@vitejs/plugin-react';
+// vite.config.js
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react' // if using React
 
 export default defineConfig({
   plugins: [react()],
-  base: '/art-frontend/',  // important! tells Vite to prefix assets with /art-frontend/
-  build: {
-    outDir: 'dist',         // default output folder
-  },
-});
+  base: '/art-frontend/'  // <<--- THIS IS CRUCIAL
+})
